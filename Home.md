@@ -5,7 +5,7 @@ The key differences from the default stencil init are:
   globalScript: './src/global/global.ts',
 ```
 * the components specific styles [in the `Componet` decorator](https://github.com/ghingis/stencil-style-mode/blob/main/src/components/my-component/my-component.tsx#L6-L9)
-```
+```ts
   styleUrls: {
     ios: 'my-component-ios.css',
     md: 'my-component-md.css',
