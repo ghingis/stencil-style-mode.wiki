@@ -1,5 +1,5 @@
 The key differences from the default stencil init are:
-* `src/global/global.ts`
+* [`src/global/global.ts`](https://github.com/ghingis/stencil-style-mode/blob/main/src/global/global.ts)
 * the [config](https://github.com/ghingis/stencil-style-mode/blob/main/stencil.config.ts#L5) in `stencil.config.ts` that registers it
 ```ts
   globalScript: './src/global/global.ts',
