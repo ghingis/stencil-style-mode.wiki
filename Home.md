@@ -11,3 +11,5 @@ The key differences from the default stencil init and what you need to make `mod
     md: 'my-component-md.css',
   },
 ```
+
+>Note: The decorators in your components have to have a non-empty `styleUrls` in order to `getMode()` return with the proper value.
